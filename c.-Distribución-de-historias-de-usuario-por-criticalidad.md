@@ -1,1 +1,1 @@
-Cuadro
+![](https://github.com/shuzz22260427/Progra-2/blob/master/images/Criticalidad.PNG)
