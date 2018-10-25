@@ -2,31 +2,31 @@ GoS es un juego side scroller. El jugador maneja a un caballero medieval montado
 
 Los enemigos son oleadas de dragones pequeños que aparecen al estilo de space invaders. Los dragones lanzan fuego hacia la izquierda tratando de derribar al caballero. Los dragones avanzan hacia la izquierda. Si más de 3 dragones logran esquivar al caballero, el jugador pierde la partida. Los dragones tienen diferentes características. Es posible darle click a un dragón y ver en una esquina, sus características. Por ejemplo:
 
-● Nombre generado aleatoriamente.
+- Nombre generado aleatoriamente.
 
-● Velocidad de recarga de fuego (de 1 a 100).
+- Velocidad de recarga de fuego (de 1 a 100).
 
-● Edad (de 1 a 1000 años). No hay dos dragones con la misma edad por oleada.
+- Edad (de 1 a 1000 años). No hay dos dragones con la misma edad por oleada.
 
-● Resistencia (de 1 a 3): indica que tantos dispararon soportan antes de morir.
+- Resistencia (de 1 a 3): indica que tantos dispararon soportan antes de morir.
 
-● Clase: comandante (solo 1 por oleada), capitanes (tienen grupos de dragones y capitanes bajo su control) e infantería.
+- Clase: comandante (solo 1 por oleada), capitanes (tienen grupos de dragones y capitanes bajo su control) e infantería.
 
-● Padre. Cada dragón tiene un padre (menos el primer dragon). Esto se asigna aleatoriamente a la hora de crearlo. Un dragón no puede ser el padre de más de dos dragones.
+- Padre: Cada dragón tiene un padre (menos el primer dragon). Esto se asigna aleatoriamente a la hora de crearlo. Un dragón no puede ser el padre de más de dos dragones.
 
 Conforme el nivel avanza, se incluyen más dragones en la oleada. La oleada inicial empieza con 100 dragones y cada nivel aumenta la oleada anterior en 20%. Los dragones son muy inteligentes. Cuando el jugador derriba a un dragón, la oleada cambia de alineación:
 
-● Inicialmente aparecen en completo desorden, en un layout similar al de space invaders, pero a lo interno no tienen ningún orden.
+- Inicialmente aparecen en completo desorden, en un layout similar al de space invaders, pero a lo interno no tienen ningún orden.
 
-● Selection sort según edad (aleatoriamente de menor a mayor o viceversa).
+- Selection sort según edad (aleatoriamente de menor a mayor o viceversa).
 
-● Insertion sort por velocidad (aleatoriamente de menor a mayor o viceversa).
+- Insertion sort por velocidad (aleatoriamente de menor a mayor o viceversa).
 
-● Quick Sort por edad (aleatoriamente de menor a mayor o viceversa).
+- Quick Sort por edad (aleatoriamente de menor a mayor o viceversa).
 
-● Arbol binario por familias. Visualmente se debe ver la alineación de los dragones como un árbol. Si el padre de uno o más dragones mueren, se les busca un reemplazo.
+- Arbol binario por familias. Visualmente se debe ver la alineación de los dragones como un árbol. Si el padre de uno o más dragones mueren, se les busca un reemplazo.
 
-● Árbol AVL por edades.
+- Árbol AVL por edades.
 
 Cuando se llega a la última alineación, se reinicia a la alineación por selection sort. Cuando se aplica la alineación se debe ver de forma animada el proceso de ordenamiento y acomodo en pantalla. En todo momento se debe indicar la alineación actual. En todo momento, el jugador puede ver un árbol B con todos los dragones de la oleada ordenado por nombre. Este árbol se mantiene actualizado según los dragones de la oleada. Es decir, si un dragón muere, se debe actualizar adecuadamente aplicando las reglas de árboles B.
 
