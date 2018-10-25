@@ -1,1 +1,1 @@
-Cuadro
+[]!(https://github.com/shuzz22260427/Progra-2/blob/master/images/División%20de%20tareas%20entre%20miembros%20de%20equipo.PNG)
