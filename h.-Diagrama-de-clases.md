@@ -7,3 +7,7 @@ Diagrama de clases por paquetes.
 - Game:
 
 ![](https://github.com/shuzz22260427/Progra-2/blob/master/images/Game.png)
+
+- Logic, List:
+
+![](https://github.com/shuzz22260427/Progra-2/blob/master/images/Logic.jpg)
