@@ -1,1 +1,1 @@
-![](https://github.com/shuzz22260427/Progra-2/blob/master/images/Plan%20de%20Iteraciones.jpg)
+![](https://github.com/shuzz22260427/Progra-2/blob/master/images/Diagrama%20de%20Componentes.png)
