@@ -11,3 +11,7 @@ Diagrama de clases por paquetes.
 - Logic, List:
 
 ![](https://github.com/shuzz22260427/Progra-2/blob/master/images/Logic.jpg)
+
+- Logic, Trees:
+
+![](https://github.com/shuzz22260427/Progra-2/blob/master/images/DiagramaÁrboles.png)
