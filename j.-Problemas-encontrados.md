@@ -1,3 +1,3 @@
 # Bugs y errores:
 Durante la programacion se encontraron varios errores a la hora de serializar debido al uso de jars incorrectos, tambien hubieron problemas con el movimiento de los dragones en un principio, ya que estos se movian de forma aleatoria en ciertos casos al momento de ordenar.
-Por otro lado en los algoritmos de ordenamiento de encontraron problemas con las llamdas recursivas del quicksort, ya que ocurria el error StackOverflow.
+Por otro lado en los algoritmos de ordenamiento de encontraron problemas con las llamadas recursivas del quicksort, ya que ocurria el error StackOverflow.
